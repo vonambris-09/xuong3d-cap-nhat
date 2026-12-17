@@ -17,8 +17,14 @@
   "Thẻ tên 3D": [],
   "Chậu & bình 3D": [],
   "Hoạ tiết bề mặt 3D": [],
-  "Tô màu 3D": [],
+  "Tô màu 3D": [
+    {
+      "ten": "Hướng dẫn Tô màu 3D",
+      "link": "https://www.youtube.com/watch?v=EsN80tantU4"
+    }
+  ],
   "Bảng QR Shop 3D": [],
+  "Tách clicker 3D": [],
   "Bao lì xì 3D": [],
   "Lưới ép nhiệt 3D": [],
   "Hộp nhạc thẻ": []
